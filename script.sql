@@ -312,3 +312,13 @@ SELECT * FROM item_pedido;
 
 -- 10. Testar tabela pagamento
 SELECT * FROM pagamento;
+
+SELECT 
+    nome as roupa,
+    tamanho,
+    genero
+FROM
+    roupa
+WHERE
+    roupa.genero = 'Feminino'
+ORDER BY roupa ASC;
