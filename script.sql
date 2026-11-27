@@ -340,4 +340,19 @@ WHERE
 ORDER BY
     l.nome DESC;
 
+--ATIVIDADE 8
+
+SELECT
+    r.nome AS roupa,
+    c.nome AS colecao,
+    c.estacao
+FROM
+    roupa r
+INNER JOIN
+    colecao c ON r.fk_colecao = c.id_colecao
+WHERE
+    c.ano = 2026
+ORDER BY
+    c.nome ASC;
+
 
