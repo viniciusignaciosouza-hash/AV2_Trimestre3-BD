@@ -313,12 +313,31 @@ SELECT * FROM item_pedido;
 -- 10. Testar tabela pagamento
 SELECT * FROM pagamento;
 
+--ATIVIDADE 1
+
 SELECT 
-    nome as roupa,
-    tamanho,
-    genero
+    r.nome as roupa,
+    r.tamanho,
+    r.genero
 FROM
-    roupa
+    roupa r
 WHERE
-    roupa.genero = 'Feminino'
+    r.genero = 'Feminino'
 ORDER BY roupa ASC;
+
+--ATIVIDADE 5
+
+SELECT
+    v.nome_exibicao AS vitrine,
+    l.nome AS loja,
+    l.endereco AS loja
+FROM
+    vitrine v
+INNER JOIN 
+    loja l ON v.fk_loja = l.id_loja
+WHERE
+    v.ativa = 'True'
+ORDER BY
+    l.nome DESC;
+
+
