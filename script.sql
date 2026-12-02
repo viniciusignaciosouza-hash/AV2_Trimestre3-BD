@@ -355,4 +355,14 @@ WHERE
 ORDER BY
     c.nome ASC;
 
+--ATIVIDADE 1 BANCO DE DADOS 2
+
+SELECT 
+    us.nome AS usuario,
+    us.email,
+    us.perfil
+FROM  usuario us
+    WHERE us.perfil = 'DESENVOLVEDOR'
+ORDER BY us.perfil ASC;
+
 
